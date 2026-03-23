@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-image: url(./assets/riashat-rafat-Ph5VL5Tilto-unsplash.jpg);
+    background-size: cover;
+    background-repeat:
+    no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+.container #signup{
+    margin-bottom:16px;
+}
+.container{
+    width: 500px;
+    background-color: #fff;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 20px;
+    text-align: center;
+}
+.input_field{
+    width: 100%;
+    background-color: gainsboro;
+    margin-bottom: 16px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+}
+.input_field input{
+    width: 95%;
+    padding: 16px 0;
+    outline: none;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: transparent;
+}
+.fa-user, .fa-lock, .fa-envelope{
+    margin-left: 10px;
+} 
+.input_field input {
+    background-color: gainsboro !important; /* সর্বদা gainsboro রাখবে */
+    width: 95%;
+    padding: 16px 0;
+    outline: none;
+    border: none;
+}
+
+.input_field input:focus {
+    background-color: gainsboro !important; /* ফোকাস অবস্থাতেও একই রং */
+}
+.demo{
+    color:#2f3542 ;
+    text-align: left;
+}
+.demo a {
+    color:#43658b;
+}
+.button_group {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+}
+.signup_signin{
+    padding: 10px 34px;
+    border-radius: 8px;
+    background-color: #fff; 
+    border: none; 
+}
+.btn_signup{
+    background-color: #3742fa;
+    color: #fff;
+    transition: all 0.3s;
+    outline: 1px solid #3742fa;
+}
